@@ -1,0 +1,14 @@
+name = "tgbot-saysticker"
+main = "src/index.js"
+compatibility_date = "2026-07-19"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tgbot-saysticker"
+database_id = "758f3eb6-e794-464b-94af-037a7b0fef28"
+migrations_dir = "migrations"
+
+[vars]
+STICKER_GENERATOR_URL = "https://sticker-generator.liyin.workers.dev/"
+SAY_STICKER_TEMPLATE_URL = "https://stickergeneratortemplate.pages.dev/SaySticker/SaySticker.json"

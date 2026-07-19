@@ -1,0 +1,15 @@
+{
+  "name": "say-sticker-bot-worker",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test",
+    "webhook:set": "node scripts/set-webhook.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.112.0"
+  }
+}
