@@ -9,6 +9,8 @@ SayStickerBot 的 Cloudflare Workers 重写版。它接收 Telegram Webhook，�
 ## 功能
 
 - 私聊转发文字消息即可生成并收录语录贴纸。
+- Bot API 无法读取头像时，若转发来源带公开用户名，则回退读取
+  `t.me/<username>` 的公开头像。
 - 同一用户、同一段文字只保存一次，重复转发直接复用 Telegram `file_id`。
 - 贴图包名称保持旧版格式：
   `Say_<username_or_userID>_by_<BotUsername>`。
